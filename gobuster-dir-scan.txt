@@ -1,0 +1,7 @@
+wiki                [36m (Status: 301)[0m [Size: 307][34m [--> http://blocky.htb/wiki/][0m
+wp-content          [36m (Status: 301)[0m [Size: 313][34m [--> http://blocky.htb/wp-content/][0m
+plugins             [36m (Status: 301)[0m [Size: 310][34m [--> http://blocky.htb/plugins/][0m
+wp-includes         [36m (Status: 301)[0m [Size: 314][34m [--> http://blocky.htb/wp-includes/][0m
+javascript          [36m (Status: 301)[0m [Size: 313][34m [--> http://blocky.htb/javascript/][0m
+wp-admin            [36m (Status: 301)[0m [Size: 311][34m [--> http://blocky.htb/wp-admin/][0m
+phpmyadmin          [36m (Status: 301)[0m [Size: 313][34m [--> http://blocky.htb/phpmyadmin/][0m
